@@ -1,0 +1,5 @@
+{
+  "name": "WamsAudit",
+  "description": "An automated web security auditing platform for non-destructive vulnerability assessment, integrating ZAP-style methodologies with AI-enhanced reporting.",
+  "requestFramePermissions": []
+}
